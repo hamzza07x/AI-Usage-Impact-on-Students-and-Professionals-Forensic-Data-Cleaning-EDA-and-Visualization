@@ -19,7 +19,16 @@
 ---
 
 ## Table of contents
-[Why this project](#why-this-project) · [Key findings](#key-findings) · [The two-datasets problem](#the-two-datasets-problem) · [Data-quality audit](#data-quality-audit) · [Design decisions](#design-decisions-and-what-i-tested) · [Scaling and transformation](#scaling-and-transformation) · [Research questions](#the-five-research-questions-answered) · [Figures](#figures) · [Repository structure](#repository-structure) · [How to run](#how-to-run) · [Limitations](#limitations) · [Next steps](#next-steps) · [Author](#author)
+· [Why this project](#why-this-project)
+· [Key findings](#key-findings)
+· [The two-datasets problem](#the-two-datasets-problem)
+· [Data-quality audit](#data-quality-audit)
+· [Design decisions](#design-decisions-and-what-i-tested)
+· [Scaling and transformation](#scaling-and-transformation)
+· [Research questions](#the-five-research-questions-answered)
+· [Figures](#figures) · [Repository structure](#repository-structure)
+· [How to run](#how-to-run) · [Limitations](#limitations)
+· [Next steps](#next-steps) · [Author](#author)
 
 ## Why this project
 Most tutorials hand you clean data. This one did not. Cells read `2 hrs`, `$20`, `1500 USD`, `Free` and `twenty`; education levels were written 17 different ways; scores of 15 appeared on a 0-10 scale; and the same extreme values repeated dozens of times. The goal was to find *every* problem that could distort the answers, fix what could be fixed, flag what could not, and **show with numbers how each decision changes the result**.
