@@ -54,7 +54,7 @@ What this repository demonstrates:
 
 The same round extremes also repeat: an income of 150,000 appears 72 times, 40 hours saved appears 103 times, 14 work hours a day appears 103 times. My reading is that the last 700 records were generated from short menus of preset values; the evidence is strong but the file alone cannot prove it. Every analysis is therefore reported for all records **and** by batch.
 
-<p align="center"><img src="figures/09_rq5_correlation_heatmaps_by_group_and_batch.png" alt="Correlation heatmaps by group and batch" width="92%"></p>
+<p align="center"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/09_rq5_correlation_heatmaps_by_group_and_batch.png" alt="Correlation heatmaps by group and batch" width="92%"></p>
 
 ## Data-quality audit
 Every cleaning action is logged. **Records affected** counts *different* records changed or flagged by that step.
@@ -123,9 +123,9 @@ flowchart LR
 
 <details><summary>Scaling and transformation figures</summary>
 
-<img src="figures/01_scaling_comparison_original_minmax_zscore.png" alt="Min-Max vs Z-score" width="90%">
-<img src="figures/02_transformations_cost_and_income.png" alt="Transformations of cost and income" width="90%">
-<img src="figures/03_transformations_other_skewed_columns.png" alt="Transformations of other skewed columns" width="90%">
+<img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/01_scaling_comparison_original_minmax_zscore.png" alt="Min-Max vs Z-score" width="90%">
+<img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/02_transformations_cost_and_income.png" alt="Transformations of cost and income" width="90%">
+<img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/03_transformations_other_skewed_columns.png" alt="Transformations of other skewed columns" width="90%">
 
 </details>
 
