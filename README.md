@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/github_cover.png" alt="AI Usage and Impact: data cleaning, EDA and visualization" width="100%">
+  <img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/ai-usage-impact-analysis.png" alt="AI Usage and Impact: data cleaning, EDA and visualization" width="100%">
 </p>
 
 <h1 align="center">AI Usage &amp; Impact on Students and Professionals</h1>
