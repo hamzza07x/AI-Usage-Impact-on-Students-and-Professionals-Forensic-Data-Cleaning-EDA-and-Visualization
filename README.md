@@ -108,16 +108,16 @@ flowchart LR
 ## Figures
 <table>
 <tr>
-<td width="50%"><a href="figures/04_rq1_respondent_profile.png"><img src="figures/04_rq1_respondent_profile.png" alt="RQ1 respondent profile"></a><br><sub><b>RQ1</b> respondent profile</sub></td>
-<td width="50%"><a href="figures/05_rq1_ai_tools_and_purposes.png"><img src="figures/05_rq1_ai_tools_and_purposes.png" alt="RQ1 tools and purposes"></a><br><sub><b>RQ1</b> tools and purposes</sub></td>
+<td width="50%"><a href="figures/04_rq1_respondent_profile.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/04_rq1_respondent_profile.png" alt="RQ1 respondent profile"></a><br><sub><b>RQ1</b> respondent profile</sub></td>
+<td width="50%"><a href="figures/05_rq1_ai_tools_and_purposes.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/05_rq1_ai_tools_and_purposes.png" alt="RQ1 tools and purposes"></a><br><sub><b>RQ1</b> tools and purposes</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="figures/06_rq2_ai_hours_and_productivity_distributions.png"><img src="figures/06_rq2_ai_hours_and_productivity_distributions.png" alt="RQ2 distributions"></a><br><sub><b>RQ2</b> AI hours and productivity</sub></td>
-<td width="50%"><a href="figures/07_rq3_students_vs_professionals_satisfaction_and_cost.png"><img src="figures/07_rq3_students_vs_professionals_satisfaction_and_cost.png" alt="RQ3 students vs professionals"></a><br><sub><b>RQ3</b> students vs professionals</sub></td>
+<td width="50%"><a href="figures/06_rq2_ai_hours_and_productivity_distributions.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/06_rq2_ai_hours_and_productivity_distributions.png" alt="RQ2 distributions"></a><br><sub><b>RQ2</b> AI hours and productivity</sub></td>
+<td width="50%"><a href="figures/07_rq3_students_vs_professionals_satisfaction_and_cost.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/07_rq3_students_vs_professionals_satisfaction_and_cost.png" alt="RQ3 students vs professionals"></a><br><sub><b>RQ3</b> students vs professionals</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="figures/08_rq4_time_saved_and_usage_consistency.png"><img src="figures/08_rq4_time_saved_and_usage_consistency.png" alt="RQ4 time saved"></a><br><sub><b>RQ4</b> time saved and consistency</sub></td>
-<td width="50%"><a href="figures/10_rq5_pairwise_scatter_by_user_type.png"><img src="figures/10_rq5_pairwise_scatter_by_user_type.png" alt="RQ5 pairwise scatter"></a><br><sub><b>RQ5</b> pairwise relationships</sub></td>
+<td width="50%"><a href="figures/08_rq4_time_saved_and_usage_consistency.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/08_rq4_time_saved_and_usage_consistency.png" alt="RQ4 time saved"></a><br><sub><b>RQ4</b> time saved and consistency</sub></td>
+<td width="50%"><a href="figures/10_rq5_pairwise_scatter_by_user_type.png"><img src="https://github.com/hamzza07x/AI-Usage-Impact-on-Students-and-Professionals-Forensic-Data-Cleaning-EDA-and-Visualization/blob/main/figures/figures/09_rq5_correlation_heatmaps_by_group_and_batch.png" alt="RQ5 pairwise scatter"></a><br><sub><b>RQ5</b> pairwise relationships</sub></td>
 </tr>
 </table>
 
